@@ -2,10 +2,10 @@
   "repo": "RLinf/RLinf",
   "url": "https://github.com/RLinf/RLinf",
   "description": "RLinf: Reinforcement Learning Infrastructure for Embodied and Agentic AI",
-  "stars": 5804,
-  "forks": 899,
+  "stars": 5809,
+  "forks": 900,
   "language": "Python",
-  "ogImage": "https://opengraph.githubassets.com/82bb92fedf528b02d6d205d7cc570fd0701b9a66b29b8ee09c3a838515585cc1/RLinf/RLinf",
+  "ogImage": "https://opengraph.githubassets.com/6be4ecc5b48b9ffead7501b213799f95ae546f7e3b516b0b091c4b7c69c5c901/RLinf/RLinf",
   "contributor": {
     "login": "sxngt",
     "verified": true,
@@ -14,5 +14,5 @@
     "commits": 2,
     "prsUrl": "https://github.com/RLinf/RLinf/pulls?q=is%3Apr+is%3Amerged+author%3Asxngt"
   },
-  "updatedAt": "2026-12-08T14:39:29+00:00"
+  "updatedAt": "2026-12-09T16:59:21+00:00"
 }
