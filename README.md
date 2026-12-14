@@ -13,13 +13,11 @@
 2021 - 2023 / INJE Medical LAB - Researcher<br>
 2023        / Always Yoga - Parttime SWE<br>
 2023 - 2024 / MITS LAB - Research Intern<br>
-2023-2025 / Team Exhibition BE SWE<br>
-
+2023 - 2025 / Team Exhibition BE SWE<br>
+2025 - 2027 / M.S. in AI Convergence Robotics<br>
+2025 - 2027 / Yeirin - CTO <br>
 ## Currently working at 
-Inje SC Lab - Master's program<br>
-<br>
-**Yeirin Co., Ltd - Representative Director** <br>
-**Yeirin - CTO** <br>
+**PLAIF / Physical AI Engineer** <br>
 
 ## Papers
   COVID-19 related SNS crawling - NLP topic modeling, sentiment analysis paper / SCI-indexed journals (IF =4.0)
