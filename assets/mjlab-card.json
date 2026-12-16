@@ -2,7 +2,7 @@
   "repo": "mujocolab/mjlab",
   "url": "https://github.com/mujocolab/mjlab",
   "description": "Isaac Lab API, powered by MuJoCo-Warp, for RL and robotics research",
-  "stars": 3551,
+  "stars": 3555,
   "forks": 624,
   "language": "Python",
   "ogImage": "https://repository-images.githubusercontent.com/999275152/f23cfd68-461d-4a19-a685-57fc56884c35",
@@ -14,5 +14,5 @@
     "commits": 2,
     "prsUrl": "https://github.com/mujocolab/mjlab/pulls?q=is%3Apr+is%3Amerged+author%3Asxngt"
   },
-  "updatedAt": "2026-12-15T23:26:07+00:00"
+  "updatedAt": "2026-12-16T14:35:17+00:00"
 }
