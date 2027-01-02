@@ -2,7 +2,7 @@
   "repo": "isaac-sim/IsaacLab",
   "url": "https://github.com/isaac-sim/IsaacLab",
   "description": "Unified framework for robot learning with multi-physics/renderer support",
-  "stars": 9020,
+  "stars": 9026,
   "forks": 4103,
   "language": "Python",
   "ogImage": "https://repository-images.githubusercontent.com/567038244/f2137db8-ef81-4a1e-b948-019c4b6040d8",
@@ -14,5 +14,5 @@
     "commits": 2,
     "prsUrl": "https://github.com/isaac-sim/IsaacLab/pulls?q=is%3Apr+is%3Amerged+author%3Asxngt"
   },
-  "updatedAt": "2027-01-01T11:24:33+00:00"
+  "updatedAt": "2027-01-02T10:35:31+00:00"
 }
